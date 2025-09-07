@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="light-theme">
+<h1 id="mensagem">Bom dia ☀️</h1>
+<h3 id="titulo_noite" style="display:none;">Atividades para fazer durante a noite:</h3>
+<h3 id="titulo_dia">Atividades para fazer durante o dia:</h3>
+
+    <ol id="lista_dia">
+        <li class="list">Se bronzear: o Sol aqui não é opcional.</li>
+        <li class="list">Ir a feira: a não ser que existam feiras da madrugada, é uma boa opção fazer á luz do Sol.</li>
+        <li class="list">Fazer trilha: eu mesma nunca vi um grupo de excursão andar numa mata fechada de noite, mas é do critério de vocês.</li>
+    </ol>
+
+    <ol id="lista_noite" style="display:none;">   
+        <li class="list">Comer pizza: já parou pra pensar que as pizzarias só funcionam de noite?</li>
+        <li class="list">Observar as estrelas: "mas o Sol é uma estrela" então observe o Sol por uns segundos aí me conta como foi🌞.</li>
+        <li class="list">Acender a luz: é óbvio, mas as luzes só se acendem quando começa a anoitecer.</li> 
+    </ol>
+
+    <button class="btn" id="theme-toggle">
+        <!-- Ícones do dia -->
+        <span class="label proximo_noite">Noite</span>
+        <img src="imagens/icons8-moon-and-stars.gif" alt="Lua animada" class="icon moon">
+
+        <!-- Ícones da noite -->
+        <span class="label">Dia</span>
+        <img src="imagens/icons8-sun.gif" alt="Sol animado" class="icon sun">
+        
+    </button>
+
+
+<div>
+    <script src="app.js"></script>
+    <noscript>You need to enable JavaScript to view the full site.</noscript>
+</div>
+    
+</body>
+</html>

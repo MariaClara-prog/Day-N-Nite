@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  font-family: "Montserrat", sans-serif;
+  
+}
+
+:root
+/*aqui é a raiz da página, um conjunto de variáveis globais. E essas são as cores*/
+{
+  
+    --blue: #87CEFA ;
+    --darkblue:#191970;
+    --white:#FFFFFF;
+    --black:#000000;
+}
+
+*
+/* seletor universal e se aplica a todos os elementos da página*/
+{
+color: var(--fontColor);
+}
+
+body {
+  padding: 40px;
+  background: var(--bg);
+  color: var(--fontColor);
+  text-align: left;   /* <-- antes estava center */
+  
+}
+
+h1 
+{
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+h3
+{
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+
+}
+
+ol {
+  margin-bottom: 20px;
+  list-style: circle;
+}
+
+.list 
+{
+    /* ID e seletores de classe é o que associa as coisas daqui pra lá no HTML. ID é por elemento, classes pro estilo de vários. */
+    text-align: left;
+    margin: 0 auto 20px auto;
+    list-style: square;
+}
+
+.light-theme 
+{
+  --fontColor: var(--darkblue);
+  --bg: var(--blue);
+  --btnBg:var(--white);
+  --btnfontColor: var(--black);
+}
+
+.dark-theme
+{
+  --fontColor: var(--white);
+  --bg: var(--darkblue);
+  --btnBg:var(--white);
+  --btnfontColor: var(--white);
+}
+
+
+.btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  min-width: 140px;
+  height: 70px;
+  border-radius: 35px;
+  border: none;
+  background: var(--btnBg);
+  color: var(--btnfontColor);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  overflow: hidden;
+}
+
+/* Escondidos por padrão */
+.icon, .label { display: none; }
+
+/* Tema claro → mostra "Noite + lua" */
+.light-theme .label-noite,
+.light-theme .moon {display: inline;}
+
+/* Tema escuro → mostra "Dia + sol */
+.dark-theme .label-dia,
+.dark-theme .sun {display: inline;}
+
+body {
+  transition: background-color 0.8s ease, color 0.8s ease;
+}
+
+h1, h3, ol {
+  transition: background-color 0.8s ease, color 0.8s ease;
+}
