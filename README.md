@@ -19,3 +19,9 @@ Melhorias futuras
 
 - Inserir animações mais avançadas
 - Adicionar mensagens motivacionais
+
+---
+## 📝 Nota
+Este projeto foi desenvolvido como um **desafio de aprendizado criativo**, explorando HTML, CSS e JavaScript de forma divertida.  
+O foco principal é praticar conceitos de **tema claro/escuro, manipulação de DOM e transições visuais**.
+
